@@ -67,3 +67,6 @@
 [2026-07-11 12:30:14.919212] "🎯 Detection engineering truth: The best detections catch attackers when they're being lazy. Stop chasing edge cases—focus on high-confidence patterns that actually fire. Work smarter, not harder."
 [2026-07-11 12:30:38.009205] "🪣 Cloud security PSA: Misconfigured S3 buckets are STILL the #1 attack surface in 2024. Yes, still. Audit yours today before someone else does it for you. 🔓"
 [2026-07-11 12:31:11.111852] "When someone asks "can we disable SSL verification just this once?" 💀"
+[2026-07-11 17:30:15.133734] "🎯 Detection engineering truth: The best detections catch attackers when they get lazy. Stop chasing edge cases—focus on high-confidence patterns that actually fire. 🔥"
+[2026-07-11 17:30:47.213289] "🕵️ Threat hunting tip: Hunt lateral movement, not the initial breach. Attackers spend WAY more time moving through your network than getting in. That's your window. ⏱️"
+[2026-07-11 17:31:12.772281] "Security isn't paranoia. 🛡️ It's being realistic about what attackers will actually try—then being ready before they do."
