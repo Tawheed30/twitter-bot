@@ -73,3 +73,6 @@
 [2026-07-12 08:08:16.371154] "🔐 What's your most underrated security win? Mine: enforcing MFA EVERYWHERE (yes, even that "harmless" internal tool). What's yours? 👇"
 [2026-07-12 08:08:38.913392] "Security isn't paranoia. It's just being realistic about what attackers will *actually* try. 🎯 Assume they're already knocking."
 [2026-07-12 08:09:01.030798] "Security team: We NEED zero-trust architecture 🛡️"
+[2026-07-12 12:30:12.390613] "Real talk: How much of your SOC's time is burned on compliance theater 🎭 vs actual threat hunting? Be honest."
+[2026-07-12 12:30:51.948738] ""Secure" vs "actually secure" 👇 One team pays attention. The other just hopes for the best. Which are you?"
+[2026-07-12 12:31:30.035088] "Security isn't paranoia. 🎯 It's being realistic about what attackers WILL try. Big difference."
