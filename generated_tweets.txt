@@ -70,3 +70,6 @@
 [2026-07-11 17:30:15.133734] "🎯 Detection engineering truth: The best detections catch attackers when they get lazy. Stop chasing edge cases—focus on high-confidence patterns that actually fire. 🔥"
 [2026-07-11 17:30:47.213289] "🕵️ Threat hunting tip: Hunt lateral movement, not the initial breach. Attackers spend WAY more time moving through your network than getting in. That's your window. ⏱️"
 [2026-07-11 17:31:12.772281] "Security isn't paranoia. 🛡️ It's being realistic about what attackers will actually try—then being ready before they do."
+[2026-07-12 08:08:16.371154] "🔐 What's your most underrated security win? Mine: enforcing MFA EVERYWHERE (yes, even that "harmless" internal tool). What's yours? 👇"
+[2026-07-12 08:08:38.913392] "Security isn't paranoia. It's just being realistic about what attackers will *actually* try. 🎯 Assume they're already knocking."
+[2026-07-12 08:09:01.030798] "Security team: We NEED zero-trust architecture 🛡️"
