@@ -85,3 +85,6 @@
 [2026-07-13 12:30:14.838715] "When someone asks "can we disable SSL verification just this once?" 💀 There's no such thing as "just this once" in security. That's how breaches start. 🔐"
 [2026-07-13 12:30:39.319673] "Attackers don't pick locks—they walk through the doors you left open. 🚪 Most breaches follow the path of least resistance. Secure your SSH keys. That's literally it. 🔑"
 [2026-07-13 12:31:02.427240] "When someone asks "can we disable SSL verification just this once?" 💀 Narrator: it was never just this once. 🚩"
+[2026-07-13 17:30:16.732878] "🪣 Your S3 buckets are leaking. Misconfigured storage is STILL the #1 cloud attack surface in 2024. Attackers are scanning right now. Audit yours today—before they do. 🔓"
+[2026-07-13 17:30:37.846386] "🎯 Security isn't paranoia. It's knowing exactly what attackers will try—and being ready before they knock. The best defenders think like hackers. 🛡️"
+[2026-07-13 17:31:08.935479] "🪣 Your S3 buckets are leaking. Misconfigured storage is STILL the #1 cloud attack surface in 2024. Attackers are scanning right now. Audit yours today—before they do. 🔓"
