@@ -94,3 +94,6 @@
 [2026-07-14 12:30:16.188878] "🔥 Honest question: How much of your SOC's time is spent on compliance theater vs. actual threat hunting? Because "check the box" ≠ "catch the breach." 👀"
 [2026-07-14 12:30:57.283658] ""Secure" vs. "actually secure" 🔐 One team stays paranoid and pays attention. The other just closes their eyes and hopes. Which are you?"
 [2026-07-14 12:31:29.750466] "Security team: We need zero-trust architecture 🛡️"
+[2026-07-14 17:30:16.118687] "🎯 Threat hunting truth: Attackers spend WAY more time moving laterally than breaking in. Stop watching the front door—watch the hallways. 🚪👀 Where's your blind spot?"
+[2026-07-14 17:30:56.129261] "🔒 "Secure" vs. "actually secure": One team watches. The other just prays. 🙏 Hope is not a security strategy. Which team are you?"
+[2026-07-14 17:31:21.639097] "Security: We need zero-trust architecture 🛡️"
